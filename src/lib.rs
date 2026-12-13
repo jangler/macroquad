@@ -399,7 +399,7 @@ impl Context {
     }
 
     fn begin_frame(&mut self) {
-        telemetry::begin_gpu_query("GPU");
+        //telemetry::begin_gpu_query("GPU");
 
         self.ui_context.process_input();
 
@@ -429,7 +429,7 @@ impl Context {
             }
         }
 
-        telemetry::end_gpu_query();
+        //telemetry::end_gpu_query();
 
         self.mouse_wheel = Vec2::new(0., 0.);
         self.keys_pressed.clear();
